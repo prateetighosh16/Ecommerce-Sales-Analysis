@@ -1,0 +1,71 @@
+product_id,product_name,category,unit_price,unit_cost
+P0001,Headphones 1,Electronics,9713,5930.07
+P0002,Smartwatch 2,Electronics,1047,814.27
+P0003,Keyboard 3,Electronics,2939,2070.77
+P0004,Mouse 4,Electronics,16077,12013.34
+P0005,Speaker 5,Electronics,4215,2679.3
+P0006,Monitor 6,Electronics,16108,9258.54
+P0007,Headphones 7,Electronics,642,435.6
+P0008,Smartwatch 8,Electronics,13953,8261.53
+P0009,Keyboard 9,Electronics,15981,11251.21
+P0010,Mouse 10,Electronics,1926,1076.13
+P0011,Speaker 11,Electronics,344,189.99
+P0012,Monitor 12,Electronics,16878,8723.01
+P0013,Headphones 13,Electronics,1450,762.68
+P0014,Smartwatch 14,Electronics,15002,8007.77
+P0015,T-Shirt 1,Fashion,6767,5023.61
+P0016,Jeans 2,Fashion,10889,5868.41
+P0017,Shoes 3,Fashion,5229,3729.43
+P0018,Handbag 4,Fashion,5758,4442.57
+P0019,Jacket 5,Fashion,9112,4767.12
+P0020,T-Shirt 6,Fashion,9138,4424.44
+P0021,Jeans 7,Fashion,3343,1736.84
+P0022,Shoes 8,Fashion,4326,2955.95
+P0023,Handbag 9,Fashion,17455,11029.8
+P0024,Jacket 10,Fashion,2412,1660.13
+P0025,T-Shirt 11,Fashion,13849,7477.53
+P0026,Jeans 12,Fashion,10564,7619.15
+P0027,Shoes 13,Fashion,695,487.68
+P0028,Handbag 14,Fashion,12948,6724.12
+P0029,Mixer 1,Home & Kitchen,7950,6028.24
+P0030,Cookware 2,Home & Kitchen,2446,1465.82
+P0031,Bedsheet 3,Home & Kitchen,17522,10978.85
+P0032,Lamp 4,Home & Kitchen,5591,3795.5
+P0033,Storage Box 5,Home & Kitchen,5818,3292.6
+P0034,Mixer 6,Home & Kitchen,17212,13037.1
+P0035,Cookware 7,Home & Kitchen,9110,5890.16
+P0036,Bedsheet 8,Home & Kitchen,691,463.1
+P0037,Lamp 9,Home & Kitchen,15174,7922.37
+P0038,Storage Box 10,Home & Kitchen,2129,1289.61
+P0039,Mixer 11,Home & Kitchen,365,240.47
+P0040,Cookware 12,Home & Kitchen,17400,13222.38
+P0041,Bedsheet 13,Home & Kitchen,13355,8282.96
+P0042,Lamp 14,Home & Kitchen,14527,10393.04
+P0043,Face Wash 1,Beauty,15283,7836.25
+P0044,Moisturizer 2,Beauty,566,412.52
+P0045,Shampoo 3,Beauty,4696,2581.82
+P0046,Perfume 4,Beauty,14393,9200.45
+P0047,Sunscreen 5,Beauty,13831,10239.39
+P0048,Face Wash 6,Beauty,11006,7274.22
+P0049,Moisturizer 7,Beauty,5394,3194.62
+P0050,Shampoo 8,Beauty,7573,4602.6
+P0051,Perfume 9,Beauty,2268,1678.88
+P0052,Sunscreen 10,Beauty,11821,7283.73
+P0053,Face Wash 11,Beauty,9675,5330.91
+P0054,Moisturizer 12,Beauty,4649,3271.99
+P0055,Shampoo 13,Beauty,15175,7763.28
+P0056,Perfume 14,Beauty,14744,7371.52
+P0057,Fiction 1,Books,8688,4551.23
+P0058,Self Help 2,Books,10801,7856.64
+P0059,Biography 3,Books,5907,3090.32
+P0060,Academic Book 4,Books,5758,4354.72
+P0061,Cookbook 5,Books,10874,6148.33
+P0062,Fiction 6,Books,3188,1677.16
+P0063,Self Help 7,Books,8337,4054.65
+P0064,Biography 8,Books,2299,1141.73
+P0065,Academic Book 9,Books,3708,1839.22
+P0066,Cookbook 10,Books,3349,2201.44
+P0067,Fiction 11,Books,9408,5626.82
+P0068,Self Help 12,Books,12332,7095.8
+P0069,Biography 13,Books,17723,13159.35
+P0070,Academic Book 14,Books,9205,6768.8
